@@ -25,7 +25,21 @@
 
 配缓冲液时，每个组分都要单独算称多少克、加多少毫升。做一批试剂时尤其繁琐。BioSyn Solution Preparation Batch 把所有配方放在一张表里，一次性算出全部称量量。
 
-> 在线溶液配制计算请访问 [BioSyn 溶液配制计算器](https://biosyn-inc.com/tools/solution-preparation) — 本工具是其桌面端批量制备增强版。
+> 在线操作请用 [Stock Solution Calculator](https://biosyn-inc.com/stock-solution-calculator/)、[Molarity Calculator](https://biosyn-inc.com/molarity-calculator/) 与 [Dilution Calculator](https://biosyn-inc.com/dilution-calculator/) — 均在浏览器本地计算，不上传数据；本仓库是同一场景的桌面板批量制备增强版。
+
+## 在线工具速查（按场景）
+
+无需安装，计算在浏览器中完成。按实验场景直接打开：
+
+| 场景 | BioSyn 在线计算器 |
+|---|---|
+| 称量、摩尔质量与摩尔浓度 | [Molarity Calculator](https://biosyn-inc.com/molarity-calculator/) · [Molar Mass Calculator](https://biosyn-inc.com/molar-mass-calculator/) |
+| 储备液、稀释与百分比 | [Stock Solution Calculator](https://biosyn-inc.com/stock-solution-calculator/) · [Dilution Calculator](https://biosyn-inc.com/dilution-calculator/) · [Serial Dilution Calculator](https://biosyn-inc.com/serial-dilution-calculator/) · [Percent Solution Calculator](https://biosyn-inc.com/percent-solution-calculator/) |
+| 缓冲液与单位换算 | [Buffer Calculator](https://biosyn-inc.com/buffer-calculator/) · [Unit Sheet](https://biosyn-inc.com/unit-sheet/) |
+| PCR / qPCR | [Primer Tm Calculator](https://biosyn-inc.com/primer-tm-calculator/) · [PCR Master Mix Calculator](https://biosyn-inc.com/pcr-master-mix-calculator/) · [qPCR Efficiency Calculator](https://biosyn-inc.com/qpcr-efficiency-calculator/) · [Delta Delta Ct Calculator](https://biosyn-inc.com/delta-delta-ct-calculator/) |
+| DNA / RNA 与克隆 | [DNA Concentration Calculator](https://biosyn-inc.com/dna-concentration-calculator/) · [Ligation Ratio Calculator](https://biosyn-inc.com/ligation-ratio-calculator/) · [Transformation Efficiency Calculator](https://biosyn-inc.com/transformation-efficiency-calculator/) |
+| 蛋白与细胞培养 | [Protein Concentration Calculator](https://biosyn-inc.com/protein-concentration-calculator/) · [Cell Counting Calculator](https://biosyn-inc.com/cell-counting-calculator/) · [Cell Seeding Density Calculator](https://biosyn-inc.com/cell-seeding-density-calculator/) |
+| 全部工具 / 方法指南 | [33 个计算器](https://biosyn-inc.com/calculators/) · [36 篇方法指南](https://biosyn-inc.com/guides/) |
 
 ## 依赖与安装
 
@@ -46,7 +60,7 @@
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/your-org/biosyn-solution-preparation.git
+git clone https://github.com/anleeylee/biosyn-solution-preparation.git
 cd biosyn-solution-preparation
 
 # 2. 安装依赖
@@ -83,7 +97,7 @@ mass = C × V × MW
 
 ## About
 
-By [BioSyn Inc.](https://biosyn-inc.com/) — explore more [solution and buffer preparation tools](https://biosyn-inc.com/tools/solution-preparation).
+By [BioSyn](https://biosyn-inc.com/) — browse the [BioSyn calculators](https://biosyn-inc.com/calculators/) and [method guides](https://biosyn-inc.com/guides/).
 
 ## License
 
